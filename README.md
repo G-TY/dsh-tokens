@@ -1,16 +1,16 @@
 # DSH-tokens
 
-A small token vault for DeepSeek Harness. Keep API tokens (GitHub, npm, anything else you paste around) in one sidebar panel, and let any conversation read them on demand through a `token_vault` tool — or save a new one when you explicitly ask it to.
+给 DSH 加一个 **令牌保管库**：侧栏一个入口，集中管理各个服务的 token，别的对话需要时能自己找到。
 
-The panel stores only **references and notes** itself: the token values live in DSH's own credential store (`~/.dsh/.credentials.yaml`), the same place DSH already keeps secrets. Nothing is copied into a second file, and the index that makes refs discoverable is `~/.dsh/dsh-tokens.json` (mode `0600`).
+面板本身只保存 **引用名和说明**，令牌值写进 DSH 自己的凭据库（`~/.dsh/.credentials.yaml`）——和 DSH 原本存密钥的地方一致，不会多出一份副本。让引用可被枚举的索引放在 `~/.dsh/dsh-tokens.json`（权限 `0600`）。
 
 ![Token vault in the light theme](assets/screenshot-light.png)
 
 ---
 
-给 DSH 加一个 **令牌保管库**：侧栏一个入口，集中管理各个服务的 token，别的对话需要时能自己找到。
+A small token vault for DeepSeek Harness. Keep API tokens (GitHub, npm, anything else you paste around) in one sidebar panel, and let any conversation read them on demand through a `token_vault` tool — or save a new one when you explicitly ask it to.
 
-面板本身只保存 **引用名和说明**，令牌值写进 DSH 自己的凭据库（`~/.dsh/.credentials.yaml`）——和 DSH 原本存密钥的地方一致，不会多出一份副本。让引用可被枚举的索引放在 `~/.dsh/dsh-tokens.json`（权限 `0600`）。
+The panel stores only **references and notes** itself: the token values live in DSH's own credential store (`~/.dsh/.credentials.yaml`), the same place DSH already keeps secrets. Nothing is copied into a second file, and the index that makes refs discoverable is `~/.dsh/dsh-tokens.json` (mode `0600`).
 
 ## 安装
 
