@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "令牌保管库",
+    "description": "把 GitHub、OpenAI 等服务的 token 集中存进 DSH 凭据库，并通过 token_vault 工具提供给所有会话。",
+    "detail": "docs/DETAIL.md"
+  }
+}

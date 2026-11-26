@@ -1,0 +1,53 @@
+{
+  "name": "dsh-tokens",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "A token vault for DeepSeek Harness: keep API tokens in the DSH credential store, manage them from a sidebar panel, and let every session discover them through the token_vault tool.",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "tokens",
+    "secrets",
+    "credential",
+    "vault"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/G-TY/dsh-tokens.git"
+  },
+  "homepage": "https://github.com/G-TY/dsh-tokens#readme",
+  "bugs": {
+    "url": "https://github.com/G-TY/dsh-tokens/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale",
+    "docs",
+    "assets",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

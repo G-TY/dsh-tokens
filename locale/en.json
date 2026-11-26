@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Token vault",
+    "description": "Keep GitHub, OpenAI and other API tokens in the DSH credential store, and expose them to every session through the token_vault tool.",
+    "detail": "docs/DETAIL.md"
+  }
+}
