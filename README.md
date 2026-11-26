@@ -15,8 +15,10 @@ The panel stores only **references and notes** itself: the token values live in 
 ## 安装
 
 ```sh
-dsh plugin add dsh-tokens
+dsh plugin add github:G-TY/dsh-tokens
 ```
+
+桌面端也可以直接在 **设置 → 插件** 里装（收录进插件市场后，在 **插件 → 插件市场** 搜 `dsh-tokens` 即可）。
 
 装好后侧栏出现 **令牌保管库** 入口；宿主端工具 `token_vault` 对所有会话立即可用（浏览器端改动需要刷新页面，或点侧栏左上角的 ⟳）。
 
